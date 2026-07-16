@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjana Bhukya | Portfolio</title>
+    <!-- Favicon using SVG Data URI with initials 'SB' in Gold -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23121212'/%3E%3Ctext x='50%25' y='65%25' font-family='serif' font-size='55' fill='%23D4AF37' font-weight='bold' text-anchor='middle'%3ESB%3C/text%3E%3C/svg%3E">
+    
+    <!-- Google Fonts: DM Serif Display & DM Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        charcoal: {
+                            900: '#0B0B0C',
+                            800: '#121214',
+                            700: '#1A1A1E',
+                            600: '#25252A',
+                            500: '#3E3E45',
+                            400: '#7E7E86',
+                        },
+                        gold: {
+                            50: '#FDFBF7',
+                            100: '#FAF4E8',
+                            200: '#F0E2C5',
+                            300: '#E4CC9B',
+                            400: '#D5B16B',
+                            500: '#C59640',
+                            600: '#A4772C',
+                            700: '#845D21',
+                            800: '#644419',
+                            900: '#462E10',
+                            active: '#D4AF37'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"DM Serif Display"', 'serif'],
+                        sans: ['"DM Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        body {
+            background-color: #0B0B0C;
+            font-family: 'DM Sans', sans-serif;
+        }
+        .serif-title {
+            font-family: 'DM Serif Display', serif;
+        }
+        /* Custom scrollbar to match the premium theme */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0B0C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #25252A;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C59640;
+        }
+    </style>
+</head>
+<body class="text-charcoal-400 min-h-screen selection:bg-gold-500 selection:text-charcoal-900 overflow-x-hidden">
+
+    <!-- Top Premium Navigation Bar -->
+    <header class="border-b border-charcoal-600/30 sticky top-0 bg-charcoal-900/80 backdrop-blur-md z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="serif-title text-2xl text-gold-active tracking-wider hover:opacity-80 transition-opacity">
+                Sanjana<span class="text-white">.B</span>
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="text-white hover:text-gold-active transition-colors">About</a>
+                <a href="#skills" class="hover:text-white transition-colors">Skills</a>
+                <a href="#experience" class="hover:text-white transition-colors">Experience</a>
+                <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+                <a href="#certifications" class="hover:text-white transition-colors">Certifications</a>
+            </nav>
+            <div>
+                <a href="mailto:23r11a62f2@gcet.edu.in" class="border border-gold-500/40 hover:border-gold-active text-gold-active hover:bg-gold-500/10 px-4 py-2 rounded-lg text-sm transition-all duration-300 shadow-lg shadow-gold-500/5 flex items-center gap-2">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Get In Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area: Bento Dashboard -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 py-8 lg:py-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- TILE 1: HERO / ABOUT (Col-span 2) -->
+            <section id="about" class="md:col-span-2 bg-gradient-to-br from-charcoal-800 to-charcoal-700/80 border border-charcoal-600/20 rounded-3xl p-8 lg:p-10 relative overflow-hidden flex flex-col justify-between group shadow-2xl hover:border-gold-500/30 transition-all duration-500">
+                <!-- Subtle gold ambient light -->
+                <div class="absolute -right-10 -top-10 w-40 h-40 bg-gold-600/10 rounded-full blur-3xl group-hover:bg-gold-600/20 transition-all duration-500"></div>
+                
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-gold-500/10 border border-gold-500/20 text-gold-active px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> CSE Student | Cybersecurity Aspirant
+                    </div>
+                    <h1 class="serif-title text-4xl sm:text-5xl lg:text-6xl text-white leading-tight">
+                        Sanjana Bhukya
+                    </h1>
+                    <p class="text-base sm:text-lg text-charcoal-400 max-w-xl leading-relaxed">
+                        Motivated B.Tech Computer Science student with hands-on experience in cybersecurity and blockchain, skilled in problem-solving and teamwork. Passionate about building practical, secure solutions and preparing for a cybersecurity internship by 2027.
+                    </p>
+                </div>
+
+                <div class="mt-8 pt-8 border-t border-charcoal-600/30 flex flex-wrap gap-6 items-center text-sm">
+                    <div class="flex items-center gap-2 text-charcoal-400">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-gold-active"></i>
+                        <span>Hyderabad, India</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-charcoal-400">
+                        <i data-lucide="graduation-cap" class="w-4 h-4 text-gold-active"></i>
+                        <span>Geethanjali College of Engineering & Tech</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TILE 2: CONTACT & PROFILES -->
+            <section class="bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 flex flex-col justify-between shadow-2xl hover:border-gold-500/30 transition-all duration-500 relative overflow-hidden group">
+                <div class="absolute -left-10 -bottom-10 w-40 h-40 bg-gold-600/5 rounded-full blur-3xl"></div>
+                <div>
+                    <h3 class="serif-title text-2xl text-white mb-6 tracking-wide">Connect With Me</h3>
+                    <div class="space-y-4">
+                        <a href="mailto:23r11a62f2@gcet.edu.in" class="flex items-center gap-4 p-3 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:border-gold-500/30 hover:bg-charcoal-700/50 transition-all group/link">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-active group-hover/link:bg-gold-500 group-hover/link:text-charcoal-900 transition-colors">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-charcoal-400 block">Email Address</span>
+                                <span class="text-sm font-medium text-white truncate max-w-[180px] block">23r11a62f2@gcet.edu.in</span>
+                            </div>
+                        </a>
+                        <a href="tel:+918074088813" class="flex items-center gap-4 p-3 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:border-gold-500/30 hover:bg-charcoal-700/50 transition-all group/link">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/10 flex items-center justify-center text-gold-active group-hover/link:bg-gold-500 group-hover/link:text-charcoal-900 transition-colors">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-charcoal-400 block">Phone Number</span>
+                                <span class="text-sm font-medium text-white block">+91 8074088813</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Coding Profiles / Social Bar -->
+                <div class="mt-8 pt-6 border-t border-charcoal-600/30">
+                    <span class="text-xs text-charcoal-400 block mb-3 uppercase tracking-wider">Coding Networks</span>
+                    <div class="flex gap-3">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-charcoal-700/60 flex items-center justify-center border border-charcoal-600/20 hover:border-gold-active hover:text-white transition-all text-charcoal-400" title="GitHub">
+                            <i data-lucide="github" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-charcoal-700/60 flex items-center justify-center border border-charcoal-600/20 hover:border-gold-active hover:text-white transition-all text-charcoal-400" title="LinkedIn">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <!-- Generic coding community icon representing Codeforces/Leetcode links -->
+                        <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-xl bg-charcoal-700/60 flex items-center justify-center border border-charcoal-600/20 hover:border-gold-active hover:text-white transition-all text-charcoal-400" title="LeetCode">
+                            <i data-lucide="code" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TILE 3: EDUCATION -->
+            <section class="bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 flex flex-col justify-between shadow-2xl hover:border-gold-500/30 transition-all duration-500">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/15 flex items-center justify-center text-gold-active">
+                            <i data-lucide="book-open" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="serif-title text-2xl text-white">Education</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-gold-active text-xs font-semibold tracking-wider block">2023 - 2027</span>
+                            <h4 class="text-lg font-bold text-white mt-1 leading-snug">Bachelor of Technology</h4>
+                            <p class="text-sm text-charcoal-400">Computer Science & Engineering (Cyber Security)</p>
+                            <p class="text-xs text-charcoal-500 mt-1">Geethanjali College of Engineering & Technology, Keesara</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-6 pt-6 border-t border-charcoal-600/30 flex items-center justify-between">
+                    <span class="text-xs text-charcoal-400 uppercase tracking-wider">Current Performance</span>
+                    <span class="text-lg font-serif font-bold text-gold-active">7.75 CGPA</span>
+                </div>
+            </section>
+
+            <!-- TILE 4: WORK EXPERIENCE (Col-span 2) -->
+            <section id="experience" class="md:col-span-2 bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 shadow-2xl hover:border-gold-500/30 transition-all duration-500 relative group overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-40 h-40 bg-gold-600/5 rounded-full blur-3xl"></div>
+                <div class="flex items-center gap-3 mb-6">
+                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 flex items-center justify-center text-gold-active">
+                        <i data-lucide="briefcase" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="serif-title text-2xl text-white">Experience</h3>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="relative pl-6 border-l-2 border-gold-500/20 group-hover:border-gold-500/40 transition-colors duration-300">
+                        <div class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-gold-active"></div>
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Full Stack Developer Intern</h4>
+                                <span class="text-sm text-gold-active">Intuitive Data Solutions (IDS)</span>
+                            </div>
+                            <span class="text-xs text-charcoal-400 bg-charcoal-700/60 px-3 py-1 rounded-full w-max border border-charcoal-600/20">Apr 2025 – Jun 2025</span>
+                        </div>
+                        <ul class="space-y-2 text-sm text-charcoal-400 list-disc list-outside pl-4">
+                            <li>Designed and developed a full-stack Energy Auditing and Certification system to analyze user energy consumption and generate digital audit certificates.</li>
+                            <li>Enabled users to view previous audits and download generated certificates, simulating real-world energy compliance workflows.</li>
+                            <li>Gained hands-on experience in designing, building, and deploying real-world auditing platforms.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TILE 5: TECHNICAL SKILLS (Col-span 3 / Full Width) -->
+            <section id="skills" class="lg:col-span-3 bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 shadow-2xl hover:border-gold-500/30 transition-all duration-500">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/15 flex items-center justify-center text-gold-active">
+                            <i data-lucide="cpu" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="serif-title text-2xl text-white">Skills Inventory</h3>
+                    </div>
+                    <span class="text-xs text-charcoal-400 uppercase tracking-widest bg-charcoal-700/40 px-3 py-1 rounded-full border border-charcoal-600/10">Tech & Tools</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Programming Languages -->
+                    <div class="p-5 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:bg-charcoal-700/50 transition-colors">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold-active"></span> Programming
+                        </h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">C</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">Java</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Technologies -->
+                    <div class="p-5 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:bg-charcoal-700/50 transition-colors">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold-active"></span> Frontend
+                        </h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">HTML</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">CSS</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">React.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Developer Tools -->
+                    <div class="p-5 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:bg-charcoal-700/50 transition-colors">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold-active"></span> Dev Tools
+                        </h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">VS Code</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">Git</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">GitHub</span>
+                        </div>
+                    </div>
+
+                    <!-- Professional Skills -->
+                    <div class="p-5 rounded-2xl bg-charcoal-700/30 border border-charcoal-600/10 hover:bg-charcoal-700/50 transition-colors">
+                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3 flex items-center gap-2">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold-active"></span> Professional
+                        </h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">Problem Solving</span>
+                            <span class="px-3 py-1.5 rounded-lg bg-charcoal-900 border border-charcoal-600/20 text-xs text-charcoal-300">Communication</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TILE 6 & 7: PROJECTS PORTFOLIO (Col-span 2 for wider content) -->
+            <section id="projects" class="md:col-span-2 bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 shadow-2xl hover:border-gold-500/30 transition-all duration-500">
+                <div class="flex items-center gap-3 mb-8">
+                    <div class="w-10 h-10 rounded-xl bg-gold-500/15 flex items-center justify-center text-gold-active">
+                        <i data-lucide="folder-git-2" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="serif-title text-2xl text-white">Projects</h3>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Project 1 -->
+                    <div class="p-6 rounded-2xl bg-charcoal-700/20 border border-charcoal-600/20 hover:border-gold-500/20 hover:bg-charcoal-700/40 transition-all group/project">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h4 class="text-lg font-bold text-white group-hover/project:text-gold-active transition-colors">Tower Tapper</h4>
+                            <span class="text-xs text-gold-active bg-gold-500/5 border border-gold-500/10 px-2 py-0.5 rounded-md font-mono">Mobile Signal Booster</span>
+                        </div>
+                        <p class="text-sm text-charcoal-400 mb-4 leading-relaxed">
+                            Enabled improved mobile connectivity in rural areas through a cost-effective, passive signal boosting solution, targeting low-signal zones without requiring power infrastructure and without radiation emission.
+                        </p>
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-charcoal-600/10">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-1 bg-charcoal-900 text-[11px] text-charcoal-400 rounded">Telecom Engineering</span>
+                                <span class="px-2 py-1 bg-charcoal-900 text-[11px] text-charcoal-400 rounded">Passive System</span>
+                            </div>
+                            <div class="flex gap-3 text-xs">
+                                <span class="text-charcoal-500 flex items-center gap-1 cursor-not-allowed" title="Internal Hardware Project">
+                                    <i data-lucide="eye-off" class="w-3.5 h-3.5"></i> Offline Demo
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="p-6 rounded-2xl bg-charcoal-700/20 border border-charcoal-600/20 hover:border-gold-500/20 hover:bg-charcoal-700/40 transition-all group/project">
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <h4 class="text-lg font-bold text-white group-hover/project:text-gold-active transition-colors">AI-Based Resume Screening System</h4>
+                            <span class="text-xs text-gold-active bg-gold-500/5 border border-gold-500/10 px-2 py-0.5 rounded-md font-mono">NLP / Python</span>
+                        </div>
+                        <p class="text-sm text-charcoal-400 mb-4 leading-relaxed">
+                            Engineered an intelligent resume screening system to automate candidate shortlisting by analyzing and ranking resumes against job descriptions using NLP-based matching techniques.
+                        </p>
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-3 border-t border-charcoal-600/10">
+                            <div class="flex flex-wrap gap-1.5">
+                                <span class="px-2 py-1 bg-charcoal-900 text-[11px] text-charcoal-400 rounded">Python</span>
+                                <span class="px-2 py-1 bg-charcoal-900 text-[11px] text-charcoal-400 rounded">NLP</span>
+                                <span class="px-2 py-1 bg-charcoal-900 text-[11px] text-charcoal-400 rounded">Machine Learning</span>
+                            </div>
+                            <div class="flex gap-3 text-xs">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="text-gold-active hover:underline flex items-center gap-1">
+                                    <i data-lucide="github" class="w-3.5 h-3.5"></i> Codebase
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TILE 8: CERTIFICATIONS & EDUCATION (Col-span 1) -->
+            <section id="certifications" class="bg-charcoal-800 border border-charcoal-600/20 rounded-3xl p-8 shadow-2xl hover:border-gold-500/30 transition-all duration-500 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/15 flex items-center justify-center text-gold-active">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="serif-title text-2xl text-white">Certifications</h3>
+                    </div>
+                    
+                    <ul class="space-y-4">
+                        <li class="group/cert">
+                            <span class="text-[10px] text-gold-active tracking-wider block uppercase">ORACLE Academy</span>
+                            <p class="text-sm text-white font-medium group-hover/cert:text-gold-active transition-colors">JAVA Fundamentals</p>
+                        </li>
+                        <li class="group/cert">
+                            <span class="text-[10px] text-gold-active tracking-wider block uppercase">NPTEL</span>
+                            <p class="text-sm text-white font-medium group-hover/cert:text-gold-active transition-colors">Joy of Computing Python Programming</p>
+                        </li>
+                        <li class="group/cert">
+                            <span class="text-[10px] text-gold-active tracking-wider block uppercase">NPTEL</span>
+                            <p class="text-sm text-white font-medium group-hover/cert:text-gold-active transition-colors">Design and Analysis of Algorithms</p>
+                        </li>
+                        <li class="group/cert">
+                            <span class="text-[10px] text-gold-active tracking-wider block uppercase">NPTEL</span>
+                            <p class="text-sm text-white font-medium group-hover/cert:text-gold-active transition-colors">Database Management System</p>
+                        </li>
+                        <li class="group/cert">
+                            <span class="text-[10px] text-gold-active tracking-wider block uppercase">IDS & Hedera</span>
+                            <p class="text-sm text-white font-medium group-hover/cert:text-gold-active transition-colors">Hashgraph Developer Course & Blockchain Bootcamp</p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="mt-8 pt-4 border-t border-charcoal-600/30">
+                    <p class="text-xs text-charcoal-500 italic">Verified credentials & competencies</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-charcoal-600/20 py-12 mt-16 bg-charcoal-950">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+            <p class="text-xs text-charcoal-500">
+                &copy; <span id="year"></span> Sanjana Bhukya. Built with modern minimalism.
+            </p>
+            <div class="flex gap-6 text-xs">
+                <a href="#about" class="text-charcoal-500 hover:text-white transition-colors">About</a>
+                <a href="#skills" class="text-charcoal-500 hover:text-white transition-colors">Skills</a>
+                <a href="#projects" class="text-charcoal-500 hover:text-white transition-colors">Projects</a>
+                <a href="mailto:23r11a62f2@gcet.edu.in" class="text-gold-active hover:underline">Get Contact Details</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set dynamic current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
